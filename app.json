@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Maths Practice",
+    "slug": "maths-practice",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anointed.mathspractice"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#17336B",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.anointed.mathspractice"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "54ce8678-08e1-4be8-8663-dc55da3b2efd"
+      }
+    }
+  }
+}
