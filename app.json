@@ -2,7 +2,7 @@
   "expo": {
     "name": "Maths Practice",
     "slug": "maths-practice",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -13,7 +13,7 @@
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#17336B",
-        "foregroundImage": "./assets/android-icon-foreground.png",
+        "foregroundImage": "./assets/maths.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "package": "com.anointed.mathspractice"
